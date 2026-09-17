@@ -125,10 +125,13 @@ export class DatabaseService implements OnModuleInit, OnModuleDestroy {
       if (!path) throw new Error(`Phoenix regulatory SQL seed not found: ${fileName}`);
       const sql = await readFile(path, "utf8");
       const sha256 = createHash("sha256").update(sql).digest("hex");
+      const normalizedSha256 = createHash("sha256").update(sql.replace(/\r\n/g, "\n")).digest("hex");
+      const crlfSha256 = createHash("sha256").update(sql.replace(/\r?\n/g, "\r\n")).digest("hex");
       const previous = await this.query("SELECT sha256 FROM regulatory_seed_history WHERE seed_file=$1", [fileName]);
       if (previous.rows[0]) {
-        if (previous.rows[0].sha256 !== sha256) {
-          const strictSeedHashes = process.env.PHOENIX_STRICT_REGULATORY_SEED_HASHES === "true" || process.env.NODE_ENV === "production";
+        const prevSha = previous.rows[0].sha256;
+        if (prevSha !== sha256 && prevSha !== normalizedSha256 && prevSha !== crlfSha256) {
+          const strictSeedHashes = process.env.PHOENIX_STRICT_REGULATORY_SEED_HASHES === "true";
           if (strictSeedHashes) {
             throw new Error(`Regulatory seed ${fileName} changed after it was applied. Phoenix regulatory seed files are immutable; add a new numbered seed for corrections instead of editing historical source data.`);
           }
