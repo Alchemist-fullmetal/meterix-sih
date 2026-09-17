@@ -51,6 +51,11 @@
     "verify:workflow-gates": "node scripts/verification-workflow-gates-verify.mjs",
     "verify:family-semantic": "node scripts/family-model-semantic-audit.mjs"
   },
+  "dependencies": {
+    "@nestjs/cli": "10.4.9",
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  },
   "devDependencies": {
     "@embedded-postgres/windows-x64": "18.4.0-beta.17",
     "@types/node": "^22.15.21",

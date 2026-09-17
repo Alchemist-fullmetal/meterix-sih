@@ -3,7 +3,7 @@ services:
     name: meterix-api
     runtime: node
     plan: free
-    buildCommand: npm install && npm run build:shared && npm run build -w @phoenix/api
+    buildCommand: npm install --include=dev && npm run build:shared && npm run build -w @phoenix/api
     startCommand: npm run start:api
     envVars:
       - key: NODE_ENV
