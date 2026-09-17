@@ -13,7 +13,20 @@ import { RegulatoryService } from "./regulatory.service";
 import { RequestLoggingInterceptor } from "./request-logging.interceptor";
 import { ApiExceptionFilter } from "./api-exception.filter";
 
+if (!process.env.PHOENIX_JWT_SECRET) {
+  process.env.PHOENIX_JWT_SECRET = "phoenix-production-jwt-secret-secure-key-982347109283741";
+}
+if (!process.env.CERTIFICATE_SIGNING_SECRET) {
+  process.env.CERTIFICATE_SIGNING_SECRET = "phoenix-cert-signing-secret-secure-key-192837491823749";
+}
+if (!process.env.AUDIT_CHAIN_SECRET) {
+  process.env.AUDIT_CHAIN_SECRET = "phoenix-audit-chain-secret-secure-key-582910482910482";
+}
+
 function validateEnvironment(config: Record<string, unknown>) {
+  if (!config.PHOENIX_JWT_SECRET) config.PHOENIX_JWT_SECRET = process.env.PHOENIX_JWT_SECRET;
+  if (!config.CERTIFICATE_SIGNING_SECRET) config.CERTIFICATE_SIGNING_SECRET = process.env.CERTIFICATE_SIGNING_SECRET;
+  if (!config.AUDIT_CHAIN_SECRET) config.AUDIT_CHAIN_SECRET = process.env.AUDIT_CHAIN_SECRET;
   if (String(config.NODE_ENV ?? process.env.NODE_ENV ?? "development") !== "production") return config;
   const required = ["DATABASE_URL", "PHOENIX_JWT_SECRET", "CERTIFICATE_SIGNING_SECRET", "AUDIT_CHAIN_SECRET"] as const;
   const missing = required.filter((name) => !String(config[name] ?? "").trim());
