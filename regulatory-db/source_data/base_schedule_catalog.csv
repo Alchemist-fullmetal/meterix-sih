@@ -1,0 +1,43 @@
+schedule,heading,part,code,name,item_kind,status
+First Schedule,,Part I,REF_STANDARD_WEIGHTS,Reference Standard Weights,REFERENCE_STANDARD,CATALOGUED
+First Schedule,,Part II,REF_STANDARD_METRE_BAR,Reference Standard Metre Bar,REFERENCE_STANDARD,CATALOGUED
+Second Schedule,,Part I,SECONDARY_STANDARD_WEIGHTS,Secondary Standard Weights,SECONDARY_STANDARD,CATALOGUED
+Second Schedule,,Part II,SECONDARY_STANDARD_METRE_BAR,Secondary Standard Metre Bar,SECONDARY_STANDARD,CATALOGUED
+Second Schedule,,Part III,SECONDARY_STANDARD_CAPACITY,Secondary Standard Capacity Measures,SECONDARY_STANDARD,CATALOGUED
+Third Schedule,,Part I,WORKING_STANDARD_WEIGHTS,Working Standard Weights,WORKING_STANDARD,CATALOGUED
+Third Schedule,,Part II,WORKING_STANDARD_METRE_BAR,Working Standard Metre Bar,WORKING_STANDARD,CATALOGUED
+Third Schedule,,Part III,WORKING_STANDARD_CAPACITY,Working Standard Capacity Measures,WORKING_STANDARD,CATALOGUED
+Fourth Schedule,,Part I,REFERENCE_STANDARD_BALANCES,Reference Standard Balances,STANDARD_BALANCE,CATALOGUED
+Fourth Schedule,,Part II,SECONDARY_STANDARD_BALANCES,Secondary Standard Balances,STANDARD_BALANCE,CATALOGUED
+Fourth Schedule,,Part III,WORKING_STANDARD_BALANCES,Working Standard Balances,STANDARD_BALANCE,CATALOGUED
+Fifth Schedule,,Part I,WEIGHTS_OTHER_THAN_CARAT,Weights (Other than Carat Weights),WEIGHT_STANDARD,CATALOGUED
+Fifth Schedule,,Part II,CARAT_WEIGHTS,Carat Weights,WEIGHT_STANDARD,CATALOGUED
+Fifth Schedule,,Part III,HIGH_CAPACITY_TEST_WEIGHTS,Standard Weights for Testing High Capacity Weighing Machines,WEIGHT_STANDARD,CATALOGUED
+Sixth Schedule,,Part I,LIQUID_CAPACITY_MEASURES,Liquid Capacity Measures,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part II,DISPENSING_MEASURES,Dispensing Measures,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part III,LIQUOR_MEASURES,Liquor Measures,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part IV,LENGTH_MEASURES_NON_FLEXIBLE,Length Measures (Non-Flexible),MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part V,FOLDING_SCALES,Folding Scales,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part VI,FABRIC_PLASTIC_TAPES,Fabric or Plastic Tape Measures,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part VII,STEEL_TAPE_MEASURES,Steel Tape Measures,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part VIII,SURVEYING_CHAINS,Surveying Chains,MEASURE,EXTRACTION_PENDING
+Sixth Schedule,,Part IX,OIL_QUANTITY_TAPES,Tapes for Use in Measurement of Oil Quantities,MEASURE,EXTRACTION_PENDING
+Seventh Schedule,Heading A,,NAWI,Non-Automatic Weighing Instruments,WEIGHING_INSTRUMENT,STRUCTURED
+Seventh Schedule,Heading B,Part I,BEAM_SCALES,Beam Scales,WEIGHING_INSTRUMENT,EXTRACTION_PENDING
+Seventh Schedule,Heading B,Part II,COUNTER_MACHINES,Counter Machines,WEIGHING_INSTRUMENT,EXTRACTION_PENDING
+Seventh Schedule,Heading C,,AUTOMATIC_RAIL_WEIGHBRIDGE,Automatic Rail Weighbridge,WEIGHING_INSTRUMENT,EXTRACTION_PENDING
+Seventh Schedule,Heading D,,AUTOMATIC_GRAVIMETRIC_FILLING,Automatic Gravimetric Filling Instruments,WEIGHING_INSTRUMENT,EXTRACTION_PENDING
+Seventh Schedule,Heading E,,TOTALIZING_HOPPER_WEIGHERS,Discontinuous Totalizing Automatic Weighing Instruments (Totalizing Hopper Weighers),WEIGHING_INSTRUMENT,EXTRACTION_PENDING
+Seventh Schedule,Heading F,,ROAD_VEHICLE_IN_MOTION,Automatic Instruments for Weighing Road Vehicles in Motion and Measuring Axle Loads,WEIGHING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part I,VOLUMETRIC_CONTAINER_FILLING,Volumetric Container Filling Machines,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part II,BULK_METERS,Bulk Meters,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part III,WATER_METERS,Water Meters,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part IV,LIQUIDS_OTHER_THAN_WATER,Measuring Systems for Liquids Other than Water,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part V,VOLUMETRIC_CONTAINER_LIQUID_DEVICE,Volumetric Container Type Liquid Measuring Device,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part VI,CLINICAL_THERMOMETER,Clinical Thermometer,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part VII,SPHYGMOMANOMETER,Manometers for Measuring Arterial Blood Pressure (Sphygmomanometers),MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part VIII,TAXIMETER,Taximeter,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Eighth Schedule,,Part IX,CNG_MEASURING_SYSTEM,Compressed Gaseous Fuel (CNG) Measuring Systems for Vehicles,MEASURING_INSTRUMENT,EXTRACTION_PENDING
+Ninth Schedule,,Part I,CAL_VEHICLE_TANKS,Calibration of Vehicle Tanks for Petroleum Products and Other Liquids,CALIBRATION_PROCEDURE,EXTRACTION_PENDING
+Ninth Schedule,,Part II,CAL_VERTICAL_OIL_TANKS,Method for Calibration of Vertical Oil Storage Tanks,CALIBRATION_PROCEDURE,EXTRACTION_PENDING
+Ninth Schedule,,Part III,CAPACITY_TABLE_VERTICAL_TANKS,Method for Computation of Capacity Tables for Vertical Oil Storage Tanks,CALIBRATION_PROCEDURE,EXTRACTION_PENDING

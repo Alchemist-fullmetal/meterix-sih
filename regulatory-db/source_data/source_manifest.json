@@ -1,0 +1,28 @@
+{
+  "project": "Phoenix Regulatory Database",
+  "version": "0.1",
+  "primaryIndex": "https://consumeraffairs.gov.in/pages/legal-metrology-act",
+  "principalRulesReference": "https://indiankanoon.org/doc/140790043/",
+  "sources": [
+    {
+      "id": "LMGR2011",
+      "title": "Legal Metrology (General) Rules, 2011",
+      "status": "STRUCTURED_INDEX",
+      "notes": "Base schedule catalogue and NAWI Table 17/Table 20 references are represented in v0.1."
+    },
+    {
+      "id": "LMGR_AMD_2025_7",
+      "title": "Legal Metrology (General) Seventh Amendment Rules, 2025",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/2025.12.18%20Gen%20Rules%207th%20Amendment%202%20yr%20verification%20period_1766504014.pdf",
+      "status": "PARTIALLY_STRUCTURED",
+      "notes": "Rule 27(2)(a) period change is indexed."
+    },
+    {
+      "id": "LMGR_AMD_2026_1",
+      "title": "Legal Metrology (General) Amendment Rules, 2026",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/LM_General_Rule_Amendment_2026_1768192818.pdf",
+      "status": "INDEXED",
+      "notes": "Detailed extraction pending."
+    }
+  ]
+}

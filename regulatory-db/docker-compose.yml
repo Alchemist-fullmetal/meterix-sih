@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: phoenix_reg
+      POSTGRES_PASSWORD: phoenix_reg_dev
+      POSTGRES_DB: phoenix_regulatory
+    ports:
+      - "55432:5432"
+    volumes:
+      - phoenix_regulatory_data:/var/lib/postgresql/data
+      - ./:/workspace:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U phoenix_reg -d phoenix_regulatory"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  phoenix_regulatory_data:

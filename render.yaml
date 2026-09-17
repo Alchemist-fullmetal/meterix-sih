@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: meterix-api
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build:shared && npm run build -w @phoenix/api
+    startCommand: npm run migrate && npm run seed:test-accounts && npm run start:api
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4000
+      - key: DATABASE_URL
+        fromDatabase:
+          name: meterix-postgres
+          property: connectionString
+      - key: PUBLIC_VERIFY_BASE_URL
+        sync: false # Set to your Vercel frontend URL, e.g. https://your-meterix.vercel.app
+
+databases:
+  - name: meterix-postgres
+    plan: free
+    databaseName: phoenix
+    user: phoenix

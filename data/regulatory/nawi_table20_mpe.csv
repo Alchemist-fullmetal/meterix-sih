@@ -1,0 +1,13 @@
+accuracy_class,band_index,min_load_e_exclusive,max_load_e_inclusive,mpe_multiple_e,source_reference
+I,1,,50000,0.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+I,2,50000,200000,1.0,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+I,3,200000,,1.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+II,1,,5000,0.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+II,2,5000,20000,1.0,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+II,3,20000,100000,1.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+III,1,,500,0.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+III,2,500,2000,1.0,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+III,3,2000,10000,1.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+IV,1,,50,0.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+IV,2,50,200,1.0,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"
+IV,3,200,1000,1.5,"Legal Metrology (General) Rules, 2011; Seventh Schedule; Heading A; Table 20"

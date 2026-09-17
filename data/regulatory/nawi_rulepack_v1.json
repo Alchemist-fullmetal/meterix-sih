@@ -1,0 +1,26 @@
+{
+  "code": "LMGR2011_NAWI",
+  "version": "2026.09.08",
+  "name": "Non-Automatic Weighing Instrument — LM General Rules source-derived profile",
+  "instrumentType": "NON_AUTOMATIC_WEIGHING_INSTRUMENT",
+  "authority": "Legal Metrology (General) Rules, 2011 — source-derived Phoenix profile",
+  "sourceReference": "Rule 27; Seventh Schedule; Heading A; Table 17; Table 20",
+  "sourceUrl": "https://consumeraffairs.gov.in/pages/legal-metrology-act",
+  "schedule": "Seventh Schedule",
+  "heading": "Heading A",
+  "effectiveFrom": "2026-09-08T00:00:00.000Z",
+  "legalStatus": "SOURCE_DERIVED_PROFILE",
+  "validityMonths": 12,
+  "dynamicPoints": true,
+  "disclaimer": "Source-derived SIH prototype rule pack. Table 17 classification and Table 20 verification/re-verification MPE bands are encoded. Phoenix-generated boundary test points do not replace the complete statutory physical verification procedure or competent-authority instructions.",
+  "template": [
+    { "code": "IDENTITY", "label": "Identity and markings", "kind": "CHECKLIST", "required": true },
+    { "code": "SEAL", "label": "Seal / stamping condition", "kind": "CHECKLIST", "required": true },
+    { "code": "VISUAL", "label": "Visual inspection", "kind": "CHECKLIST", "required": true },
+    { "code": "REPEATABILITY", "label": "Repeatability", "kind": "CHECKLIST", "required": true },
+    { "code": "ECCENTRIC", "label": "Eccentric loading", "kind": "CHECKLIST", "required": true },
+    { "code": "DISCRIMINATION", "label": "Discrimination / sensitivity", "kind": "CHECKLIST", "required": true },
+    { "code": "ACCURACY", "label": "Table 20 verification MPE boundary evaluation", "kind": "MEASUREMENT", "required": true, "points": [] }
+  ],
+  "points": []
+}

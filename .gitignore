@@ -1,0 +1,7 @@
+node_modules/
+apps/web/dist/
+data/uploads/
+data/.certificate-secret
+.env
+.DS_Store
+*.log

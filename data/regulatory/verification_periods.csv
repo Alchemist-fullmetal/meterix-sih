@@ -1,0 +1,4 @@
+category,months,source_reference,notes
+weights_capacity_length_tape_beam_counter,24,"Legal Metrology (General) Rules, 2011; Rule 27(2)(a)","Use only when the instrument is in one of the enumerated categories."
+storage_tank,60,"Legal Metrology (General) Rules, 2011; Rule 27(2)(b)","Storage tanks."
+other_weight_or_measure,12,"Legal Metrology (General) Rules, 2011; Rule 27(2)(c)","Residual category including generic NAWI other than categories listed in (a) and (b)."

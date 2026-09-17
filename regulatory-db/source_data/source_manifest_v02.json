@@ -1,0 +1,187 @@
+{
+  "project": "Phoenix Regulatory Database",
+  "version": "0.2.2",
+  "asOf": "2026-09-10",
+  "primaryIndex": "https://consumeraffairs.gov.in/pages/legal-metrology-act",
+  "scope": "Legal Metrology (General) Rules, 2011 and its listed corrigenda/amendments only",
+  "officialIndexEntryCount": 18,
+  "sources": [
+    {
+      "id": "LMGR2011",
+      "title": "Legal Metrology (General) Rules, 2011",
+      "type": "PRINCIPAL_RULES",
+      "notification": "G.S.R. 71(E)",
+      "publicationDate": "2011-02-07",
+      "effectiveFrom": "2011-04-01",
+      "status": "STRUCTURED"
+    },
+    {
+      "id": "LMGR2011_CORR",
+      "title": "Corrigendum — Legal Metrology (General) Rules, 2011",
+      "type": "CORRIGENDUM",
+      "status": "INDEXED",
+      "gap": "Exact corrected text/notification number and official PDF hash unresolved; publication date cross-checked against India Code",
+      "publicationDate": "2011-04-13"
+    },
+    {
+      "id": "LMGR_AMD_2012",
+      "title": "Legal Metrology (General) Amendment Rules, 2012",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 668(E)",
+      "publicationDate": "2012-09-04",
+      "effectiveFrom": "2012-09-04",
+      "status": "REVIEWED"
+    },
+    {
+      "id": "LMGR_AMD_2016_ROAD",
+      "title": "Legal Metrology (General) Amendment Rules, 2016 — Road vehicles in motion / axle loads",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 875(E)",
+      "publicationDate": "2016-09-09",
+      "effectiveFrom": "2016-09-09",
+      "status": "REVIEWED"
+    },
+    {
+      "id": "LMGR_AMD_2021",
+      "title": "Legal Metrology (General) (Amendment) Rules, 2021",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 149(E)",
+      "publicationDate": "2021-03-03",
+      "effectiveFrom": "2021-03-03",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/LM_General_Amendment_Rules2021_1732709906.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2022",
+      "title": "Legal Metrology (General) Amendment Rules, 2022",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 763(E)",
+      "publicationDate": "2022-10-04",
+      "effectiveFrom": "2022-10-04",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/239353_1732709948.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2025_1_RADAR",
+      "title": "Legal Metrology (General) Amendment Rules, 2025 — Radar Equipment for Measuring Speed of Vehicles",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 34(E)",
+      "publicationDate": "2025-01-14",
+      "effectiveFrom": "2025-07-01",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Radar%20Equipment%20Gen%20Rules%20Amendment_1744970258.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2025_2_GAS",
+      "title": "Legal Metrology (General) Second Amendment Rules, 2025 — Gas Meters",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 242(E)",
+      "publicationDate": "2025-04-21",
+      "effectiveFrom": "2025-09-01",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/2025.4.21%20Gas%20Meter%20General%20Rules_1746001659.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2025_2_GAS_CORR",
+      "title": "Legal Metrology (General) Second Amendment Rules, 2025 — Gas Meters — Corrigendum",
+      "type": "CORRIGENDUM",
+      "status": "INDEXED",
+      "gap": "Exact corrigendum delta unresolved"
+    },
+    {
+      "id": "LMGR_AMD_2025_3_SPHYG",
+      "title": "Legal Metrology (General) Third Amendment Rules, 2025 — Sphygmomanometer",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 498(E)",
+      "publicationDate": "2025-07-28",
+      "effectiveFrom": "2025-07-28",
+      "status": "REVIEWED"
+    },
+    {
+      "id": "LMGR_AMD_2025_4_MOISTURE",
+      "title": "Legal Metrology (General) Fourth Amendment Rules, 2025 — Moisture Meters",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 525(E)",
+      "publicationDate": "2025-08-04",
+      "effectiveFrom": "2026-01-01",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Gen%20Rule-%20Moisture%20Meters_1755669735.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2025_5_THERMO",
+      "title": "Legal Metrology (General) Fifth Amendment Rules, 2025 — Thermometers",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 536(E)",
+      "publicationDate": "2025-08-07",
+      "effectiveFrom": "2025-08-07",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Gen%20Rules%205th%20Amendment%20Thermometers_1756975842.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2025_6_BREATH",
+      "title": "Legal Metrology (General) Sixth Amendment Rules, 2025 — Breath Analyser",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 875(E)",
+      "publicationDate": "2025-11-28",
+      "effectiveFrom": "2026-04-01",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Gen%20Rules%206th%20Amendment%20Breath%20Analyser_1764862018.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2025_7",
+      "title": "Legal Metrology (General) Seventh Amendment Rules, 2025",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 905(E)",
+      "publicationDate": "2025-12-18",
+      "effectiveFrom": "2025-12-18",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/2025.12.18%20Gen%20Rules%207th%20Amendment%202%20yr%20verification%20period_1766504014.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2026_1",
+      "title": "Legal Metrology (General) Amendment Rules, 2026",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 10(E)",
+      "publicationDate": "2026-01-07",
+      "effectiveFrom": "2026-01-07",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/LM_General_Rule_Amendment_2026_1768192719.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2026_2_CET",
+      "title": "Legal Metrology (General) Second Amendment Rules, 2026 — Continuous Electrical Thermometer",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 122(E)",
+      "publicationDate": "2026-02-11",
+      "effectiveFrom": "2026-02-11",
+      "status": "REVIEWED",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Continuous_Electrical_Thermometer_1771307554.pdf"
+    },
+    {
+      "id": "LMGR_AMD_2026_3",
+      "title": "Legal Metrology (General) Third Amendment Rules, 2026",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 175(E)",
+      "publicationDate": "2026-03-12",
+      "effectiveFrom": "2026-03-12",
+      "status": "REVIEWED"
+    },
+    {
+      "id": "LMGR_AMD_2026_4",
+      "title": "Legal Metrology (General) Fourth Amendment Rules, 2026",
+      "type": "AMENDMENT",
+      "notification": "G.S.R. 568(E)",
+      "publicationDate": "2026-07-03",
+      "effectiveFrom": "2026-07-03",
+      "status": "REVIEWED",
+      "gap": "Exact Gazette PDF binary/hash and exact Twelfth Schedule fee delta not archived in package",
+      "supportingOfficialUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281653&lang=1",
+      "structuredEffect": "For weighing instruments with Max >= 1 tonne, after successful repeatability testing, standard weights before substitution with constant loads are one-fifth (20%) of Max."
+    }
+  ],
+  "auditNotes": [
+    "The 42 base schedule catalogue entries are separate from the 18 official General Rules source documents.",
+    "Five legacy placeholder source IDs are canonicalized by seed 200 and are not separate official documents.",
+    "Two corrigendum texts remain unresolved and are explicit source gaps rather than silently assumed."
+  ]
+}

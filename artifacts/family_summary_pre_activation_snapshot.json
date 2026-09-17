@@ -1,0 +1,3212 @@
+[
+  {
+    "code": "VOLUMETRIC_CONTAINER_FILLING",
+    "name": "Volumetric Container Filling Machines",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_VOLUMETRIC_CONTAINER_FILLING_CURRENT",
+      "code": "LMGR_VOLUMETRIC_CONTAINER_FILLING",
+      "version": "2026.09",
+      "name": "Volumetric Container Filling Machines — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_CAPACITY",
+        "label": "Container capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "L",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "PRODUCT",
+        "label": "Intended liquid/product",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_VOLUMETRIC_CONTAINER_FILLING",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / capacity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "WETTING",
+          "name": "Wet-system preparation",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CHECK_MEASURE",
+          "name": "Check measure verification",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DELIVERY",
+          "name": "Delivery capacity accuracy",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEAT_DELIVERY",
+          "name": "Two consecutive compliant deliveries",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Adjustment sealing",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "BULK_METERS",
+    "name": "Bulk Meters",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_BULK_METERS_CURRENT",
+      "code": "LMGR_BULK_METERS",
+      "version": "2026.09",
+      "name": "Bulk Meters — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "PRODUCT",
+        "label": "Petroleum product",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MIN_FLOW",
+        "label": "Minimum flow rate",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_FLOW",
+        "label": "Maximum flow rate",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MIN_DELIVERY",
+        "label": "Minimum measured quantity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "L",
+        "required": false,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_BULK_METERS",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / meter constants",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "FLOW_ACCURACY",
+          "name": "Accuracy over flow range",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ZERO",
+          "name": "Zero/registration check",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Sealing of adjustment",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "WATER_METERS",
+    "name": "Water Meters",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_WATER_METERS_CURRENT",
+      "code": "LMGR_WATER_METERS",
+      "version": "2026.09",
+      "name": "Water Meters — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_DIAMETER",
+        "label": "Nominal diameter",
+        "dataType": "NUMBER",
+        "canonicalUnit": "mm",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "CLASS",
+        "label": "Meter class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "A",
+          "B"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "QMIN",
+        "label": "Minimum flow Qmin",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "QT",
+        "label": "Transitional flow Qt",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "QN",
+        "label": "Nominal flow Qn",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 50,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "QMAX",
+        "label": "Maximum flow Qmax",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 60,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_WATER_METERS",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "PRESSURE_LOSS",
+          "name": "Loss of pressure",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "LOW_FLOW_ERROR",
+          "name": "Metering accuracy — lower flow region",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "HIGH_FLOW_ERROR",
+          "name": "Metering accuracy — upper flow region",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STARTING_FLOW",
+          "name": "Minimum starting flow",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMPERATURE",
+          "name": "Temperature suitability (model approval)",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "LIQUIDS_OTHER_THAN_WATER",
+    "name": "Measuring Systems for Liquids Other than Water",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_LIQUIDS_OTHER_THAN_WATER_CURRENT",
+      "code": "LMGR_LIQUIDS_OTHER_THAN_WATER",
+      "version": "2026.09",
+      "name": "Measuring Systems for Liquids Other than Water — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "ACCURACY_CLASS",
+        "label": "Accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "0.3",
+          "0.5",
+          "1.0",
+          "1.5"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "PRODUCT",
+        "label": "Measured liquid",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MMQ",
+        "label": "Minimum measured quantity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "L",
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MIN_FLOW",
+        "label": "Minimum flow rate",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_FLOW",
+        "label": "Maximum flow rate",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 50,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_LIQUIDS_OTHER_THAN_WATER",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 7,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / system components",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DELIVERY_ERROR",
+          "name": "Measurement error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MIN_DELIVERY",
+          "name": "Minimum measured quantity / Emin",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMP_DENSITY",
+          "name": "Temperature / pressure / density correction",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "AIR_GAS",
+          "name": "Air/gas elimination and ancillary devices",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Sealing/security",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "CNG_MEASURING_SYSTEM",
+    "name": "Compressed Gaseous Fuel (CNG) Measuring Systems for Vehicles",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_CNG_MEASURING_SYSTEM_CURRENT",
+      "code": "LMGR_CNG_MEASURING_SYSTEM",
+      "version": "2026.09",
+      "name": "Compressed Gaseous Fuel (CNG) Measuring Systems for Vehicles — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "MIN_DELIVERY",
+        "label": "Minimum measured quantity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": false,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_FLOW",
+        "label": "Maximum flow rate",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "PRESSURE_RANGE",
+        "label": "Operating pressure",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kPa",
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_CNG_MEASURING_SYSTEM",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 8,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ZERO",
+          "name": "Zero check",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DELIVERY_ERROR",
+          "name": "Delivered mass error",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "PRESSURE",
+          "name": "Pressure influence / safety-related metrological checks",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMP",
+          "name": "Temperature influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "HOSE",
+          "name": "Hose / residual quantity effects",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Sealing/security",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "VOLUMETRIC_CONTAINER_LIQUID_DEVICE",
+    "name": "Volumetric Container Type Liquid Measuring Device",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_VOLUMETRIC_CONTAINER_LIQUID_DEVICE_CURRENT",
+      "code": "LMGR_VOLUMETRIC_CONTAINER_LIQUID_DEVICE",
+      "version": "2026.09",
+      "name": "Volumetric Container Type Liquid Measuring Device — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_CAPACITY",
+        "label": "Nominal capacity",
+        "dataType": "ENUM",
+        "canonicalUnit": "L",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "5",
+          "10",
+          "20",
+          "50"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "SMALLEST_GRADUATION",
+        "label": "Smallest graduation",
+        "dataType": "NUMBER",
+        "canonicalUnit": "L",
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_VOLUMETRIC_CONTAINER_LIQUID_DEVICE",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CONSTRUCTION",
+          "name": "Bucket/float/dipstick construction",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "GRADUATION",
+          "name": "Dipstick graduation",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CAPACITY_ERROR",
+          "name": "Capacity / indication error",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking and sealing",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "CLINICAL_THERMOMETER",
+    "name": "Clinical Thermometer",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_CLINICAL_THERMOMETER_CURRENT",
+      "code": "LMGR_CLINICAL_THERMOMETER",
+      "version": "2026.09",
+      "name": "Clinical Thermometer — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "THERMOMETER_TYPE",
+        "label": "Thermometer type",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "GLASS",
+          "DIGITAL",
+          "ELECTRICAL"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "MIN_TEMP",
+        "label": "Minimum temperature",
+        "dataType": "NUMBER",
+        "canonicalUnit": "degC",
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_TEMP",
+        "label": "Maximum temperature",
+        "dataType": "NUMBER",
+        "canonicalUnit": "degC",
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "RESOLUTION",
+        "label": "Resolution",
+        "dataType": "NUMBER",
+        "canonicalUnit": "degC",
+        "required": false,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_CLINICAL_THERMOMETER",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DISPLAY",
+          "name": "Scale/display resolution",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMPERATURE_ERROR",
+          "name": "Temperature indication error",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STABILITY",
+          "name": "Stability / repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ENVIRONMENT",
+          "name": "Environmental influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DURABILITY",
+          "name": "Durability / marking permanence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "CONTINUOUS_ELECTRICAL_THERMOMETER",
+    "name": "Clinical Electrical Thermometers for Continuous Measurement",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_CONTINUOUS_ELECTRICAL_THERMOMETER_CURRENT",
+      "code": "LMGR_CONTINUOUS_ELECTRICAL_THERMOMETER",
+      "version": "2026.09",
+      "name": "Clinical Electrical Thermometers for Continuous Measurement — amendment-derived structured profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "notes": "Amendment-added family is structured for UI/officer-plan generation; numerical criteria require final source verification before server execution."
+    },
+    "parameters": [
+      {
+        "code": "MIN_TEMP",
+        "label": "Minimum temperature",
+        "dataType": "NUMBER",
+        "canonicalUnit": "degC",
+        "required": false,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_TEMP",
+        "label": "Maximum temperature",
+        "dataType": "NUMBER",
+        "canonicalUnit": "degC",
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "RESOLUTION",
+        "label": "Resolution",
+        "dataType": "NUMBER",
+        "canonicalUnit": "degC",
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_CONTINUOUS_ELECTRICAL_THERMOMETER",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMP_ERROR",
+          "name": "Temperature indication error",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "RESPONSE",
+          "name": "Response / continuous operation",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ENVIRONMENT",
+          "name": "Environmental influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "POWER",
+          "name": "Electrical influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING_DURABILITY",
+          "name": "Marking durability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "SPHYGMOMANOMETER",
+    "name": "Manometers for Measuring Arterial Blood Pressure (Sphygmomanometers)",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_SPHYGMOMANOMETER_CURRENT",
+      "code": "LMGR_SPHYGMOMANOMETER",
+      "version": "2026.09",
+      "name": "Manometers for Measuring Arterial Blood Pressure (Sphygmomanometers) — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "DEVICE_TYPE",
+        "label": "Device type",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "MERCURY",
+          "ANEROID",
+          "NON_AUTOMATED"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "MAX_PRESSURE",
+        "label": "Maximum pressure",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kPa",
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "SCALE_INTERVAL",
+        "label": "Scale interval",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kPa",
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_SPHYGMOMANOMETER",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 8,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "PRESSURE_ERROR",
+          "name": "Cuff pressure indication error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "LEAKAGE",
+          "name": "Air leakage",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DEFLATION",
+          "name": "Deflation rate",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "RAPID_EXHAUST",
+          "name": "Rapid exhaust",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "HYSTERESIS",
+          "name": "Hysteresis",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DURABILITY",
+          "name": "Pressure cycling / durability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING_DURABILITY",
+          "name": "Marking durability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "TAXIMETER",
+    "name": "Taximeter",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_TAXIMETER_CURRENT",
+      "code": "LMGR_TAXIMETER",
+      "version": "2026.09",
+      "name": "Taximeter — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "DISTANCE_CONSTANT",
+        "label": "Distance signal constant",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "TIME_CONSTANT",
+        "label": "Time basis",
+        "dataType": "NUMBER",
+        "canonicalUnit": "s",
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "FARE_INCREMENT",
+        "label": "Fare increment",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_TAXIMETER",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / software / seals",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DISTANCE",
+          "name": "Distance measurement",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TIME",
+          "name": "Elapsed-time measurement",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "FARE",
+          "name": "Fare calculation",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CHANGEOVER",
+          "name": "Distance/time tariff changeover",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "POWER",
+          "name": "Electrical influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "RADAR_SPEED",
+    "name": "Radar Equipment for Measuring Speed of Vehicles",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_RADAR_SPEED_CURRENT",
+      "code": "LMGR_RADAR_SPEED",
+      "version": "2026.09",
+      "name": "Radar Equipment for Measuring Speed of Vehicles — amendment-derived structured profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Tue Jul 01",
+      "effectiveUntil": null,
+      "notes": "Amendment-added family is structured for UI/officer-plan generation; numerical criteria require final source verification before server execution."
+    },
+    "parameters": [
+      {
+        "code": "SPEED_MIN",
+        "label": "Minimum speed",
+        "dataType": "NUMBER",
+        "canonicalUnit": "km_h",
+        "required": false,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "SPEED_MAX",
+        "label": "Maximum speed",
+        "dataType": "NUMBER",
+        "canonicalUnit": "km_h",
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "PRINCIPLE",
+        "label": "Measurement principle",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_RADAR_SPEED",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / model / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SPEED_ACCURACY",
+          "name": "Speed indication accuracy",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SENSITIVITY",
+          "name": "Sensitivity / detection",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MULTIPLE_VEHICLE",
+          "name": "Vehicle identification / multiple targets",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "EMC",
+          "name": "Electromagnetic susceptibility",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "FUNCTION",
+          "name": "Functional checks",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "GAS_METERS",
+    "name": "Gas Meters",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_GAS_METERS_CURRENT",
+      "code": "LMGR_GAS_METERS",
+      "version": "2026.09",
+      "name": "Gas Meters — amendment-derived structured profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "notes": "Amendment-added family is structured for UI/officer-plan generation; numerical criteria require final source verification before server execution. Automatic evaluator remains gated pending source-verified gas-meter corrigendum."
+    },
+    "parameters": [
+      {
+        "code": "MEASUREMENT_PRINCIPLE",
+        "label": "Measurement principle",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "QMIN",
+        "label": "Minimum flow Qmin",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "QT",
+        "label": "Transitional flow Qt",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "QMAX",
+        "label": "Maximum flow Qmax",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "CYCLIC_VOLUME",
+        "label": "Cyclic volume",
+        "dataType": "NUMBER",
+        "canonicalUnit": "L",
+        "required": false,
+        "sequenceNo": 50,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_GAS_METERS",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 7,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ERROR_CURVE",
+          "name": "Error over required flow rates",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "WME",
+          "name": "Weighted mean error",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "PRESSURE_LOSS",
+          "name": "Pressure loss",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMPERATURE",
+          "name": "Temperature influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DURABILITY",
+          "name": "Durability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "MOISTURE_METERS",
+    "name": "Moisture Meters for Cereal Grains and Oilseeds",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_MOISTURE_METERS_CURRENT",
+      "code": "LMGR_MOISTURE_METERS",
+      "version": "2026.09",
+      "name": "Moisture Meters for Cereal Grains and Oilseeds — amendment-derived structured profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Thu Jan 01",
+      "effectiveUntil": null,
+      "notes": "Amendment-added family is structured for UI/officer-plan generation; numerical criteria require final source verification before server execution."
+    },
+    "parameters": [
+      {
+        "code": "COMMODITY",
+        "label": "Grain/oilseed type",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MOISTURE_MIN",
+        "label": "Minimum moisture range",
+        "dataType": "NUMBER",
+        "canonicalUnit": "percent_moisture",
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MOISTURE_MAX",
+        "label": "Maximum moisture range",
+        "dataType": "NUMBER",
+        "canonicalUnit": "percent_moisture",
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "RESOLUTION",
+        "label": "Commercial display resolution",
+        "dataType": "NUMBER",
+        "canonicalUnit": "percent_moisture",
+        "required": true,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {
+          "eq": 0.1
+        }
+      },
+      {
+        "code": "CALIBRATION_VERSION",
+        "label": "Calibration version identifier",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 50,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_MOISTURE_METERS",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 7,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "WARMUP",
+          "name": "Warm-up / ready state",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MOISTURE_ERROR",
+          "name": "Moisture measurement error",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMPERATURE",
+          "name": "Sample/instrument temperature handling",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DATA_RECORD",
+          "name": "Measurement record / calibration version",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DATA_INTEGRITY",
+          "name": "Stored/transmitted data integrity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "EVIDENTIAL_BREATH_ANALYSER",
+    "name": "Evidential Breath Analyser",
+    "schedule": "Eighth Schedule",
+    "rulePack": {
+      "id": "RP_EVIDENTIAL_BREATH_ANALYSER_CURRENT",
+      "code": "LMGR_EVIDENTIAL_BREATH_ANALYSER",
+      "version": "2026.09",
+      "name": "Evidential Breath Analyser — amendment-derived structured profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Apr 01",
+      "effectiveUntil": null,
+      "notes": "Amendment-added family is structured for UI/officer-plan generation; numerical criteria require final source verification before server execution."
+    },
+    "parameters": [
+      {
+        "code": "MEASUREMENT_RANGE",
+        "label": "Measurement range",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "RESOLUTION",
+        "label": "Resolution",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "UNIT",
+        "label": "Displayed unit",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_EVIDENTIAL_BREATH_ANALYSER",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ZERO",
+          "name": "Zero / blank check",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ACCURACY",
+          "name": "Measurement accuracy",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "INFLUENCE",
+          "name": "Environmental / interfering substances checks",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DATA_RECORD",
+          "name": "Result/data record integrity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "NAWI",
+    "name": "Non-Automatic Weighing Instruments",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_NAWI_2026_09",
+      "code": "LMGR2011_NAWI",
+      "version": "2026.09.08",
+      "name": "NAWI — Legal Metrology General Rules source-derived profile",
+      "status": "ACTIVE",
+      "coverageLevel": "CATALOGUED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": false,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": false,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Tue Sep 08",
+      "effectiveUntil": null,
+      "notes": null
+    },
+    "parameters": [
+      {
+        "code": "MAX_CAPACITY",
+        "label": "Maximum capacity (Max)",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {
+          "gt": 0
+        }
+      },
+      {
+        "code": "MIN_CAPACITY",
+        "label": "Minimum capacity (Min)",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {
+          "gte": 0
+        }
+      },
+      {
+        "code": "VERIFICATION_SCALE_INTERVAL",
+        "label": "Verification scale interval (e)",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {
+          "gt": 0
+        }
+      },
+      {
+        "code": "SCALE_INTERVAL",
+        "label": "Actual scale interval (d)",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {
+          "gt": 0
+        }
+      },
+      {
+        "code": "ACCURACY_CLASS",
+        "label": "Accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 50,
+        "enumValues": [
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR2011_NAWI",
+      "version": "2026.09.08",
+      "status": "ACTIVE",
+      "testsCount": 7,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity and markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Seal / stamping condition",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "VISUAL",
+          "name": "Visual inspection",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "REPEATABILITY",
+          "name": "Repeatability",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ECCENTRIC",
+          "name": "Eccentric loading",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DISCRIMINATION",
+          "name": "Discrimination / sensitivity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "INDICATION_ERROR",
+          "name": "Indication error / MPE evaluation",
+          "evaluationMode": "SERVER_CALCULATED",
+          "required": true,
+          "inputs": [
+            {
+              "code": "REFERENCE_LOAD",
+              "label": "Reference load",
+              "dataType": "NUMBER",
+              "canonicalUnit": "kg",
+              "required": true,
+              "sequenceNo": 10,
+              "constraints": {
+                "gt": 0
+              }
+            },
+            {
+              "code": "OBSERVED_INDICATION",
+              "label": "Observed indication",
+              "dataType": "NUMBER",
+              "canonicalUnit": "kg",
+              "required": true,
+              "sequenceNo": 20,
+              "constraints": {}
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "BEAM_SCALES",
+    "name": "Beam Scales",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_BEAM_SCALES_CURRENT",
+      "code": "LMGR_BEAM_SCALES",
+      "version": "2026.09",
+      "name": "Beam Scales — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "CAPACITY",
+        "label": "Capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "CLASS",
+        "label": "Beam scale class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_BEAM_SCALES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / class",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "BALANCE",
+          "name": "Balance at no load",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SENSITIVITY",
+          "name": "Sensitivity / sensitiveness",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "INEQUALITY_ARMS",
+          "name": "Inequality-of-arms error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SHIFT",
+          "name": "Shift test",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Sealing / stamp provision",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "COUNTER_MACHINES",
+    "name": "Counter Machines",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_COUNTER_MACHINES_CURRENT",
+      "code": "LMGR_COUNTER_MACHINES",
+      "version": "2026.09",
+      "name": "Counter Machines — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "CAPACITY",
+        "label": "Capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_COUNTER_MACHINES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "LEVEL",
+          "name": "Horizontal level condition",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SENSITIVITY",
+          "name": "Sensitiveness at full load",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "FULL_LOAD_ERROR",
+          "name": "Full-load error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SHIFT",
+          "name": "Shift test",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Seal / stamp provision",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "AUTOMATIC_RAIL_WEIGHBRIDGE",
+    "name": "Automatic Rail Weighbridge",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_AUTOMATIC_RAIL_WEIGHBRIDGE_CURRENT",
+      "code": "LMGR_AUTOMATIC_RAIL_WEIGHBRIDGE",
+      "version": "2026.09",
+      "name": "Automatic Rail Weighbridge — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "ACCURACY_CLASS",
+        "label": "Accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "0.2",
+          "0.5",
+          "1",
+          "2"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "SCALE_INTERVAL_D",
+        "label": "Scale interval d",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_WAGON_MASS",
+        "label": "Maximum wagon mass",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_AUTOMATIC_RAIL_WEIGHBRIDGE",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 6,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / class / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STATIC",
+          "name": "Static weighing",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "IN_MOTION",
+          "name": "In-motion wagon/train weighing",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ZERO",
+          "name": "Zero-setting accuracy",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ECCENTRICITY",
+          "name": "Load receptor / eccentricity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TRACK",
+          "name": "Track alignment / operating conditions",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "AUTOMATIC_GRAVIMETRIC_FILLING",
+    "name": "Automatic Gravimetric Filling Instruments",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_AUTOMATIC_GRAVIMETRIC_FILLING_CURRENT",
+      "code": "LMGR_AUTOMATIC_GRAVIMETRIC_FILLING",
+      "version": "2026.09",
+      "name": "Automatic Gravimetric Filling Instruments — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "FILL_MASS",
+        "label": "Nominal fill mass",
+        "dataType": "NUMBER",
+        "canonicalUnit": "g",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "CLASS_FACTOR",
+        "label": "Accuracy class factor x",
+        "dataType": "NUMBER",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "REF_CLASS",
+        "label": "Reference accuracy class Ref(x)",
+        "dataType": "TEXT",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_AUTOMATIC_GRAVIMETRIC_FILLING",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 7,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / intended product",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "PRESET",
+          "name": "Preset value error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "FILL_DEVIATION",
+          "name": "Deviation of fills from average",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STATIC",
+          "name": "Static influence-factor test",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMPERATURE",
+          "name": "Temperature influence",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "POWER",
+          "name": "Power-supply influence",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MATERIAL",
+          "name": "Material test",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "TOTALIZING_HOPPER_WEIGHERS",
+    "name": "Discontinuous Totalizing Automatic Weighing Instruments (Totalizing Hopper Weighers)",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_TOTALIZING_HOPPER_WEIGHERS_CURRENT",
+      "code": "LMGR_TOTALIZING_HOPPER_WEIGHERS",
+      "version": "2026.09",
+      "name": "Discontinuous Totalizing Automatic Weighing Instruments (Totalizing Hopper Weighers) — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "ACCURACY_CLASS",
+        "label": "Accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "0.2",
+          "0.5",
+          "1",
+          "2"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "DT",
+        "label": "Totalization scale interval dt",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MAX_CAPACITY",
+        "label": "Maximum capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MIN_TOTALIZED_LOAD",
+        "label": "Minimum totalized load",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_TOTALIZING_HOPPER_WEIGHERS",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / class",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TOTALIZED_LOAD",
+          "name": "Totalized load accuracy",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STATIC_INFLUENCE",
+          "name": "Influence-quantity static test",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ZERO",
+          "name": "Zero/totalization controls",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MATERIAL",
+          "name": "Material test",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "ROAD_VEHICLE_IN_MOTION",
+    "name": "Automatic Instruments for Weighing Road Vehicles in Motion and Measuring Axle Loads",
+    "schedule": "Seventh Schedule",
+    "rulePack": {
+      "id": "RP_ROAD_VEHICLE_IN_MOTION_CURRENT",
+      "code": "LMGR_ROAD_VEHICLE_IN_MOTION",
+      "version": "2026.09",
+      "name": "Automatic Instruments for Weighing Road Vehicles in Motion and Measuring Axle Loads — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "VEHICLE_MASS_CLASS",
+        "label": "Vehicle mass accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": [
+          "0.2",
+          "0.5",
+          "1",
+          "2",
+          "5",
+          "10"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "AXLE_CLASS",
+        "label": "Axle/axle-group class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "validation": {}
+      },
+      {
+        "code": "D",
+        "label": "Scale interval d",
+        "dataType": "NUMBER",
+        "canonicalUnit": "kg",
+        "required": true,
+        "sequenceNo": 30,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "OPERATING_SPEED_MIN",
+        "label": "Minimum operating speed",
+        "dataType": "NUMBER",
+        "canonicalUnit": "km_h",
+        "required": false,
+        "sequenceNo": 40,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "OPERATING_SPEED_MAX",
+        "label": "Maximum operating speed",
+        "dataType": "NUMBER",
+        "canonicalUnit": "km_h",
+        "required": false,
+        "sequenceNo": 50,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_ROAD_VEHICLE_IN_MOTION",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 9,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / markings",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STATIC",
+          "name": "Static reference test",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "VEHICLE_MASS",
+          "name": "In-motion vehicle mass",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "AXLE_LOAD",
+          "name": "Single axle / axle-group load",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ECCENTRICITY",
+          "name": "Eccentricity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DISCRIMINATION",
+          "name": "Discrimination",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SPEED",
+          "name": "Operating-speed influence",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TEMPERATURE",
+          "name": "Static temperature",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "POWER",
+          "name": "Power supply / disturbances",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "LIQUID_CAPACITY_MEASURES",
+    "name": "Liquid Capacity Measures",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_LIQUID_CAPACITY_MEASURES_CURRENT",
+      "code": "LMGR_LIQUID_CAPACITY_MEASURES",
+      "version": "2026.09",
+      "name": "Liquid Capacity Measures — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_CAPACITY",
+        "label": "Nominal capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "L",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "FORM",
+        "label": "Measure form",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "CYLINDRICAL",
+          "CONICAL"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_LIQUID_CAPACITY_MEASURES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / denomination",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "DIMENSIONS",
+          "name": "Construction and dimensional checks",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CAPACITY_ERROR",
+          "name": "Capacity error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STAMPING",
+          "name": "Stamping provision",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "DISPENSING_MEASURES",
+    "name": "Dispensing Measures",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_DISPENSING_MEASURES_CURRENT",
+      "code": "LMGR_DISPENSING_MEASURES",
+      "version": "2026.09",
+      "name": "Dispensing Measures — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_CAPACITY",
+        "label": "Nominal capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "mL",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MEASURE_STYLE",
+        "label": "Measure style",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "CONICAL",
+          "BEAKER",
+          "OTHER"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_DISPENSING_MEASURES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / denomination",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "GRADUATION",
+          "name": "Graduation and scale",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CAPACITY_ERROR",
+          "name": "Graduation capacity error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STAMPING",
+          "name": "Stamping provision",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "LIQUOR_MEASURES",
+    "name": "Liquor Measures",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_LIQUOR_MEASURES_CURRENT",
+      "code": "LMGR_LIQUOR_MEASURES",
+      "version": "2026.09",
+      "name": "Liquor Measures — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_CAPACITY",
+        "label": "Nominal capacity",
+        "dataType": "NUMBER",
+        "canonicalUnit": "mL",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "OPERATION",
+        "label": "Operation",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": false,
+        "sequenceNo": 20,
+        "enumValues": [
+          "HAND",
+          "AUTOMATIC"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_LIQUOR_MEASURES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 4,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / denomination",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "CAPACITY_ERROR",
+          "name": "Capacity error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "STAMPING",
+          "name": "Stamping provision",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "LENGTH_MEASURES_NON_FLEXIBLE",
+    "name": "Length Measures (Non-Flexible)",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_LENGTH_MEASURES_NON_FLEXIBLE_CURRENT",
+      "code": "LMGR_LENGTH_MEASURES_NON_FLEXIBLE",
+      "version": "2026.09",
+      "name": "Length Measures (Non-Flexible) — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_LENGTH",
+        "label": "Nominal length",
+        "dataType": "NUMBER",
+        "canonicalUnit": "m",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "MATERIAL",
+        "label": "Material",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "METAL",
+          "WOOD"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_LENGTH_MEASURES_NON_FLEXIBLE",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity / denomination",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "GRADUATION",
+          "name": "Graduation quality",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "INTERVAL_ERROR",
+          "name": "Graduation interval error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "FULL_LENGTH_ERROR",
+          "name": "Full-length error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking / stamping",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "OIL_QUANTITY_TAPES",
+    "name": "Tapes for Use in Measurement of Oil Quantities",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_OIL_QUANTITY_TAPES_CURRENT",
+      "code": "LMGR_OIL_QUANTITY_TAPES",
+      "version": "2026.09",
+      "name": "Tapes for Use in Measurement of Oil Quantities — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_LENGTH",
+        "label": "Nominal length",
+        "dataType": "NUMBER",
+        "canonicalUnit": "m",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_OIL_QUANTITY_TAPES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TENSION",
+          "name": "50 N test tension",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "GRADUATION_ERROR",
+          "name": "Graduation error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "ZERO_TO_LENGTH",
+          "name": "Zero-to-length error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking / stamping",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "FOLDING_SCALES",
+    "name": "Folding Scales",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_FOLDING_SCALES_CURRENT",
+      "code": "LMGR_FOLDING_SCALES",
+      "version": "2026.09",
+      "name": "Folding Scales — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_LENGTH",
+        "label": "Nominal length",
+        "dataType": "NUMBER",
+        "canonicalUnit": "m",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_FOLDING_SCALES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "JOINTS",
+          "name": "Folding joints and straightness",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "GRADUATION",
+          "name": "Graduation check",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "LENGTH_ERROR",
+          "name": "Length error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking / stamping",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "FABRIC_PLASTIC_TAPES",
+    "name": "Fabric or Plastic Tape Measures",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_FABRIC_PLASTIC_TAPES_CURRENT",
+      "code": "LMGR_FABRIC_PLASTIC_TAPES",
+      "version": "2026.09",
+      "name": "Fabric or Plastic Tape Measures — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_LENGTH",
+        "label": "Nominal length",
+        "dataType": "NUMBER",
+        "canonicalUnit": "m",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "ACCURACY_CLASS",
+        "label": "Accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "I",
+          "II",
+          "III"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_FABRIC_PLASTIC_TAPES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TENSION",
+          "name": "Reference tension / support condition",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "INTERVAL_ERROR",
+          "name": "Length interval error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Seal / stamp",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "STEEL_TAPE_MEASURES",
+    "name": "Steel Tape Measures",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_STEEL_TAPE_MEASURES_CURRENT",
+      "code": "LMGR_STEEL_TAPE_MEASURES",
+      "version": "2026.09",
+      "name": "Steel Tape Measures — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_LENGTH",
+        "label": "Nominal length",
+        "dataType": "NUMBER",
+        "canonicalUnit": "m",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      },
+      {
+        "code": "ACCURACY_CLASS",
+        "label": "Accuracy class",
+        "dataType": "ENUM",
+        "canonicalUnit": null,
+        "required": true,
+        "sequenceNo": 20,
+        "enumValues": [
+          "I",
+          "II",
+          "III"
+        ],
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_STEEL_TAPE_MEASURES",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TENSION",
+          "name": "Reference tension / support condition",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "INTERVAL_ERROR",
+          "name": "Length interval error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "SEAL",
+          "name": "Seal / stamp",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  },
+  {
+    "code": "SURVEYING_CHAINS",
+    "name": "Surveying Chains",
+    "schedule": "Sixth Schedule",
+    "rulePack": {
+      "id": "RP_SURVEYING_CHAINS_CURRENT",
+      "code": "LMGR_SURVEYING_CHAINS",
+      "version": "2026.09",
+      "name": "Surveying Chains — structured General Rules profile",
+      "status": "STRUCTURED",
+      "coverageLevel": "NUMERIC_STRUCTURED",
+      "legalStatus": "SOURCE_DERIVED",
+      "executable": false,
+      "officerPlanReady": true,
+      "serverEvaluatorReady": false,
+      "numericalCriteriaStructured": true,
+      "authorityReviewRequired": true,
+      "effectiveFrom": "Wed Sep 09",
+      "effectiveUntil": null,
+      "notes": "Structured for dynamic Officer plan. Server evaluator is intentionally false until each numerical expression is implemented and verified in code."
+    },
+    "parameters": [
+      {
+        "code": "NOMINAL_LENGTH",
+        "label": "Nominal length",
+        "dataType": "NUMBER",
+        "canonicalUnit": "m",
+        "required": true,
+        "sequenceNo": 10,
+        "enumValues": null,
+        "validation": {}
+      }
+    ],
+    "plan": {
+      "code": "LMGR_SURVEYING_CHAINS",
+      "version": "2026.09",
+      "status": "STRUCTURED",
+      "testsCount": 5,
+      "tests": [
+        {
+          "code": "IDENTITY",
+          "name": "Identity",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "TENSION",
+          "name": "80 N test tension",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "METRE_INTERVAL",
+          "name": "Metre interval error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "OVERALL_LENGTH",
+          "name": "Overall length error",
+          "evaluationMode": "HYBRID",
+          "required": true,
+          "inputs": []
+        },
+        {
+          "code": "MARKING",
+          "name": "Marking / stamping",
+          "evaluationMode": "OFFICER_OBSERVED",
+          "required": true,
+          "inputs": []
+        }
+      ]
+    }
+  }
+]

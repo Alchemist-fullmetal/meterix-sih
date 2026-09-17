@@ -1,0 +1,24 @@
+{
+  "datasetVersion": "2026.09.08",
+  "scope": "Phoenix SIH26036 source-derived regulatory reference data",
+  "sources": [
+    {
+      "id": "LMGR2011",
+      "title": "Legal Metrology (General) Rules, 2011",
+      "authority": "Department of Consumer Affairs, Government of India",
+      "primaryIndexUrl": "https://consumeraffairs.gov.in/pages/legal-metrology-act",
+      "referenceTextUrl": "https://indiankanoon.org/doc/67045693/",
+      "relevantSections": [
+        "Rule 27 - Periodical verification of weights or measures",
+        "Seventh Schedule, Heading A, Part II - Non-Automatic Weighing Instruments",
+        "Table 17 - Classification of instruments",
+        "Table 20 - Maximum permissible errors on verification/re-verification"
+      ]
+    }
+  ],
+  "notes": [
+    "This dataset is a structured engineering representation of cited rules, not an official consolidated government database.",
+    "Phoenix keeps physical statutory verification with authorized Legal Metrology personnel.",
+    "The generated test-point set is a Phoenix boundary-check set derived from Table 20 bands and is not claimed to replace the complete statutory test procedure."
+  ]
+}
