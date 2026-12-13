@@ -37,7 +37,7 @@ function parseCsv(text) {
 
 const cataloguePath = path.join(root, "artifacts", "REGULATORY_CATALOGUE_42.csv");
 const matrixPath = path.join(root, "artifacts", "ALL_FAMILY_VERIFICATION_MATRIX.csv");
-const coverageMatrixPath = path.join(root, "REGULATORY_COVERAGE_MATRIX.csv");
+const coverageMatrixPath = path.join(root, "docs", "reports", "REGULATORY_COVERAGE_MATRIX.csv");
 const familySummaryPath = path.join(root, "artifacts", "family_summary.json");
 const amendmentSeedPath = path.join(root, "apps", "api", "regulatory", "170_amendment_instrument_rulepacks.sql");
 const familySuitePath = path.join(root, "scripts", "all-family-regression-verify.mjs");

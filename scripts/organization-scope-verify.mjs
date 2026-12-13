@@ -4,7 +4,7 @@ import path from 'node:path';
 const root = process.cwd();
 const targets = [
   'apps', 'packages', 'scripts', 'docs',
-  'README.md', 'OPEN_ME_FIRST.txt', 'AUTH_REGISTRATION_FIX_REPORT.md', 'RELEASE_NOTES_v1.6.0.md'
+  'README.md'
 ];
 const ignored = new Set(['node_modules', 'dist', '.git', '.phoenix-storage']);
 const textExtensions = new Set(['.ts', '.tsx', '.js', '.mjs', '.cjs', '.md', '.txt', '.json', '.sql', '.css', '.html']);
